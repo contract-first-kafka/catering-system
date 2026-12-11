@@ -1,0 +1,4 @@
+profile: kafka
+resourceName: catering-broker
+storage:
+  size: 5Gi
